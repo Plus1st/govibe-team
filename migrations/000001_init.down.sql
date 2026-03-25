@@ -1,0 +1,7 @@
+DROP TABLE IF EXISTS task_events;
+DROP TABLE IF EXISTS task_dependencies;
+DROP TABLE IF EXISTS tasks;
+DROP TABLE IF EXISTS stories;
+DROP TABLE IF EXISTS epics;
+DROP TABLE IF EXISTS project_members;
+DROP TABLE IF EXISTS projects;

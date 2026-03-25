@@ -1,0 +1,12 @@
+.git
+.gitignore
+.gocache
+.gomodcache
+node_modules
+web/node_modules
+internal/serverui/dist
+coverage
+dist
+tmp
+*.log
+*.out
